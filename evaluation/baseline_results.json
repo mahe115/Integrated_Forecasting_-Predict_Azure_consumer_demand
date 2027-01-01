@@ -1,0 +1,2342 @@
+{
+  "source": "data/raw/azure_usage.csv",
+  "source_sha256": "8f27f7f8b39e6226c6ffcbc7d9b12fbca43f55de6e284245200b60927a8b23d8",
+  "protocol": "80% chronological train, last 20% one-day-ahead holdout; prior observed test days available",
+  "aggregation": {
+    "usage_cpu": "mean",
+    "usage_storage": "sum",
+    "users_active": "sum"
+  },
+  "series": [
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "train_days": 72,
+      "test_days": 18,
+      "train_end": "2023-03-13",
+      "test_start": "2023-03-14",
+      "test_end": "2023-03-31",
+      "scores": {
+        "previous_day": {
+          "n": 18,
+          "rmse": 13.060400992085738,
+          "mae": 11.240740740740742,
+          "mape_percent": 15.875126578098708,
+          "mape_nonzero_n": 18
+        },
+        "trailing_7_day_mean": {
+          "n": 18,
+          "rmse": 10.477741587912387,
+          "mae": 7.973544973544973,
+          "mape_percent": 11.144999000519583,
+          "mape_nonzero_n": 18
+        },
+        "training_mean": {
+          "n": 18,
+          "rmse": 9.953588500625314,
+          "mae": 8.066358024691358,
+          "mape_percent": 11.881510115535207,
+          "mape_nonzero_n": 18
+        }
+      }
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "train_days": 72,
+      "test_days": 18,
+      "train_end": "2023-03-13",
+      "test_start": "2023-03-14",
+      "test_end": "2023-03-31",
+      "scores": {
+        "previous_day": {
+          "n": 18,
+          "rmse": 963.8311574129568,
+          "mae": 768.0555555555555,
+          "mape_percent": 20.028124167490745,
+          "mape_nonzero_n": 18
+        },
+        "trailing_7_day_mean": {
+          "n": 18,
+          "rmse": 862.0005517673209,
+          "mae": 700.2301587301588,
+          "mape_percent": 18.004896774565253,
+          "mape_nonzero_n": 18
+        },
+        "training_mean": {
+          "n": 18,
+          "rmse": 902.9714810354043,
+          "mae": 778.7283950617283,
+          "mape_percent": 18.605899347711755,
+          "mape_nonzero_n": 18
+        }
+      }
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "train_days": 72,
+      "test_days": 18,
+      "train_end": "2023-03-13",
+      "test_start": "2023-03-14",
+      "test_end": "2023-03-31",
+      "scores": {
+        "previous_day": {
+          "n": 18,
+          "rmse": 252.01488051303636,
+          "mae": 216.05555555555554,
+          "mape_percent": 20.317782538673963,
+          "mape_nonzero_n": 18
+        },
+        "trailing_7_day_mean": {
+          "n": 18,
+          "rmse": 185.70791808375395,
+          "mae": 145.66666666666666,
+          "mape_percent": 13.921598903893504,
+          "mape_nonzero_n": 18
+        },
+        "training_mean": {
+          "n": 18,
+          "rmse": 167.2584268900696,
+          "mae": 138.5956790123457,
+          "mape_percent": 12.959708314958382,
+          "mape_nonzero_n": 18
+        }
+      }
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "train_days": 72,
+      "test_days": 18,
+      "train_end": "2023-03-13",
+      "test_start": "2023-03-14",
+      "test_end": "2023-03-31",
+      "scores": {
+        "previous_day": {
+          "n": 18,
+          "rmse": 10.390819784909617,
+          "mae": 7.833333333333333,
+          "mape_percent": 10.734903291316305,
+          "mape_nonzero_n": 18
+        },
+        "trailing_7_day_mean": {
+          "n": 18,
+          "rmse": 9.13901208830109,
+          "mae": 6.820105820105824,
+          "mape_percent": 9.395294059223906,
+          "mape_nonzero_n": 18
+        },
+        "training_mean": {
+          "n": 18,
+          "rmse": 8.21003434360554,
+          "mae": 6.526748971193416,
+          "mape_percent": 8.910676383231255,
+          "mape_nonzero_n": 18
+        }
+      }
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "train_days": 72,
+      "test_days": 18,
+      "train_end": "2023-03-13",
+      "test_start": "2023-03-14",
+      "test_end": "2023-03-31",
+      "scores": {
+        "previous_day": {
+          "n": 18,
+          "rmse": 1293.9098371473442,
+          "mae": 1028.7777777777778,
+          "mape_percent": 28.398188674716717,
+          "mape_nonzero_n": 18
+        },
+        "trailing_7_day_mean": {
+          "n": 18,
+          "rmse": 908.7191466720313,
+          "mae": 702.7142857142858,
+          "mape_percent": 18.942835898925907,
+          "mape_nonzero_n": 18
+        },
+        "training_mean": {
+          "n": 18,
+          "rmse": 806.0780280034547,
+          "mae": 669.8873456790124,
+          "mape_percent": 19.08162523001581,
+          "mape_nonzero_n": 18
+        }
+      }
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "train_days": 72,
+      "test_days": 18,
+      "train_end": "2023-03-13",
+      "test_start": "2023-03-14",
+      "test_end": "2023-03-31",
+      "scores": {
+        "previous_day": {
+          "n": 18,
+          "rmse": 291.1072730875071,
+          "mae": 241.77777777777777,
+          "mape_percent": 24.96442743914583,
+          "mape_nonzero_n": 18
+        },
+        "trailing_7_day_mean": {
+          "n": 18,
+          "rmse": 225.90656618166483,
+          "mae": 186.484126984127,
+          "mape_percent": 19.185087454800726,
+          "mape_nonzero_n": 18
+        },
+        "training_mean": {
+          "n": 18,
+          "rmse": 209.23132393019034,
+          "mae": 174.96913580246914,
+          "mape_percent": 18.667118337091825,
+          "mape_nonzero_n": 18
+        }
+      }
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "train_days": 72,
+      "test_days": 18,
+      "train_end": "2023-03-13",
+      "test_start": "2023-03-14",
+      "test_end": "2023-03-31",
+      "scores": {
+        "previous_day": {
+          "n": 18,
+          "rmse": 11.196339789920545,
+          "mae": 10.074074074074074,
+          "mape_percent": 14.46462014499711,
+          "mape_nonzero_n": 18
+        },
+        "trailing_7_day_mean": {
+          "n": 18,
+          "rmse": 7.977876312405089,
+          "mae": 6.597883597883596,
+          "mape_percent": 9.410516947108126,
+          "mape_nonzero_n": 18
+        },
+        "training_mean": {
+          "n": 18,
+          "rmse": 7.7401993984906525,
+          "mae": 6.2067901234567895,
+          "mape_percent": 9.160116996344433,
+          "mape_nonzero_n": 18
+        }
+      }
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "train_days": 72,
+      "test_days": 18,
+      "train_end": "2023-03-13",
+      "test_start": "2023-03-14",
+      "test_end": "2023-03-31",
+      "scores": {
+        "previous_day": {
+          "n": 18,
+          "rmse": 927.6789435048217,
+          "mae": 742.2222222222222,
+          "mape_percent": 21.243278383960586,
+          "mape_nonzero_n": 18
+        },
+        "trailing_7_day_mean": {
+          "n": 18,
+          "rmse": 767.5711324109692,
+          "mae": 652.5952380952382,
+          "mape_percent": 20.715452101936847,
+          "mape_nonzero_n": 18
+        },
+        "training_mean": {
+          "n": 18,
+          "rmse": 790.8489647647295,
+          "mae": 644.0138888888889,
+          "mape_percent": 21.28120852971516,
+          "mape_nonzero_n": 18
+        }
+      }
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "train_days": 72,
+      "test_days": 18,
+      "train_end": "2023-03-13",
+      "test_start": "2023-03-14",
+      "test_end": "2023-03-31",
+      "scores": {
+        "previous_day": {
+          "n": 18,
+          "rmse": 170.641762505874,
+          "mae": 128.16666666666666,
+          "mape_percent": 12.26246767170609,
+          "mape_nonzero_n": 18
+        },
+        "trailing_7_day_mean": {
+          "n": 18,
+          "rmse": 132.8442262026248,
+          "mae": 110.43650793650795,
+          "mape_percent": 10.879346428056312,
+          "mape_nonzero_n": 18
+        },
+        "training_mean": {
+          "n": 18,
+          "rmse": 108.18450692488383,
+          "mae": 85.27314814814811,
+          "mape_percent": 8.649655607911981,
+          "mape_nonzero_n": 18
+        }
+      }
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "train_days": 72,
+      "test_days": 18,
+      "train_end": "2023-03-13",
+      "test_start": "2023-03-14",
+      "test_end": "2023-03-31",
+      "scores": {
+        "previous_day": {
+          "n": 18,
+          "rmse": 12.286447416704993,
+          "mae": 9.870370370370368,
+          "mape_percent": 12.948870066078163,
+          "mape_nonzero_n": 18
+        },
+        "trailing_7_day_mean": {
+          "n": 18,
+          "rmse": 7.944654549019121,
+          "mae": 6.997354497354498,
+          "mape_percent": 9.536373058828145,
+          "mape_nonzero_n": 18
+        },
+        "training_mean": {
+          "n": 18,
+          "rmse": 8.37045231031673,
+          "mae": 5.707818930041153,
+          "mape_percent": 7.476775337978794,
+          "mape_nonzero_n": 18
+        }
+      }
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "train_days": 72,
+      "test_days": 18,
+      "train_end": "2023-03-13",
+      "test_start": "2023-03-14",
+      "test_end": "2023-03-31",
+      "scores": {
+        "previous_day": {
+          "n": 18,
+          "rmse": 695.5031751664882,
+          "mae": 600.4444444444445,
+          "mape_percent": 17.465405644574336,
+          "mape_nonzero_n": 18
+        },
+        "trailing_7_day_mean": {
+          "n": 18,
+          "rmse": 629.3014177454372,
+          "mae": 525.7777777777778,
+          "mape_percent": 15.207108120129757,
+          "mape_nonzero_n": 18
+        },
+        "training_mean": {
+          "n": 18,
+          "rmse": 605.3606989309638,
+          "mae": 518.1265432098766,
+          "mape_percent": 15.587056100737717,
+          "mape_nonzero_n": 18
+        }
+      }
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "train_days": 72,
+      "test_days": 18,
+      "train_end": "2023-03-13",
+      "test_start": "2023-03-14",
+      "test_end": "2023-03-31",
+      "scores": {
+        "previous_day": {
+          "n": 18,
+          "rmse": 354.91297837952084,
+          "mae": 292.0,
+          "mape_percent": 29.703106468006336,
+          "mape_nonzero_n": 18
+        },
+        "trailing_7_day_mean": {
+          "n": 18,
+          "rmse": 216.98320676527155,
+          "mae": 181.87301587301585,
+          "mape_percent": 18.739973662202885,
+          "mape_nonzero_n": 18
+        },
+        "training_mean": {
+          "n": 18,
+          "rmse": 203.09231360940822,
+          "mae": 166.45833333333334,
+          "mape_percent": 17.280664862970102,
+          "mape_nonzero_n": 18
+        }
+      }
+    }
+  ],
+  "predictions": [
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-14",
+      "actual": 68.66666666666667,
+      "previous_day": 71.33333333333333,
+      "trailing_7_day_mean": 71.28571428571429,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-15",
+      "actual": 77.0,
+      "previous_day": 68.66666666666667,
+      "trailing_7_day_mean": 72.19047619047619,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-16",
+      "actual": 83.66666666666667,
+      "previous_day": 77.0,
+      "trailing_7_day_mean": 70.42857142857143,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-17",
+      "actual": 74.66666666666667,
+      "previous_day": 83.66666666666667,
+      "trailing_7_day_mean": 72.0,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-18",
+      "actual": 68.33333333333333,
+      "previous_day": 74.66666666666667,
+      "trailing_7_day_mean": 72.85714285714286,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-19",
+      "actual": 82.0,
+      "previous_day": 68.33333333333333,
+      "trailing_7_day_mean": 74.0952380952381,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-20",
+      "actual": 55.666666666666664,
+      "previous_day": 82.0,
+      "trailing_7_day_mean": 75.0952380952381,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-21",
+      "actual": 76.0,
+      "previous_day": 55.666666666666664,
+      "trailing_7_day_mean": 72.85714285714286,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-22",
+      "actual": 59.0,
+      "previous_day": 76.0,
+      "trailing_7_day_mean": 73.9047619047619,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-23",
+      "actual": 68.0,
+      "previous_day": 59.0,
+      "trailing_7_day_mean": 71.33333333333333,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-24",
+      "actual": 68.33333333333333,
+      "previous_day": 68.0,
+      "trailing_7_day_mean": 69.0952380952381,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-25",
+      "actual": 64.66666666666667,
+      "previous_day": 68.33333333333333,
+      "trailing_7_day_mean": 68.19047619047619,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-26",
+      "actual": 70.33333333333333,
+      "previous_day": 64.66666666666667,
+      "trailing_7_day_mean": 67.66666666666667,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-27",
+      "actual": 83.66666666666667,
+      "previous_day": 70.33333333333333,
+      "trailing_7_day_mean": 66.0,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-28",
+      "actual": 73.33333333333333,
+      "previous_day": 83.66666666666667,
+      "trailing_7_day_mean": 70.0,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-29",
+      "actual": 92.66666666666667,
+      "previous_day": 73.33333333333333,
+      "trailing_7_day_mean": 69.61904761904762,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-30",
+      "actual": 77.0,
+      "previous_day": 92.66666666666667,
+      "trailing_7_day_mean": 74.42857142857143,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_cpu",
+      "date": "2023-03-31",
+      "actual": 62.333333333333336,
+      "previous_day": 77.0,
+      "trailing_7_day_mean": 75.71428571428571,
+      "training_mean": 76.42129629629629
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-14",
+      "actual": 3496.0,
+      "previous_day": 3734.0,
+      "trailing_7_day_mean": 3755.4285714285716,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-15",
+      "actual": 4468.0,
+      "previous_day": 3496.0,
+      "trailing_7_day_mean": 3734.0,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-16",
+      "actual": 4510.0,
+      "previous_day": 4468.0,
+      "trailing_7_day_mean": 3911.285714285714,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-17",
+      "actual": 3911.0,
+      "previous_day": 4510.0,
+      "trailing_7_day_mean": 4079.285714285714,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-18",
+      "actual": 3952.0,
+      "previous_day": 3911.0,
+      "trailing_7_day_mean": 4041.714285714286,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-19",
+      "actual": 3862.0,
+      "previous_day": 3952.0,
+      "trailing_7_day_mean": 4022.5714285714284,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-20",
+      "actual": 2796.0,
+      "previous_day": 3862.0,
+      "trailing_7_day_mean": 3990.4285714285716,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-21",
+      "actual": 4607.0,
+      "previous_day": 2796.0,
+      "trailing_7_day_mean": 3856.4285714285716,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-22",
+      "actual": 3327.0,
+      "previous_day": 4607.0,
+      "trailing_7_day_mean": 4015.1428571428573,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-23",
+      "actual": 2785.0,
+      "previous_day": 3327.0,
+      "trailing_7_day_mean": 3852.1428571428573,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-24",
+      "actual": 4183.0,
+      "previous_day": 2785.0,
+      "trailing_7_day_mean": 3605.714285714286,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-25",
+      "actual": 5378.0,
+      "previous_day": 4183.0,
+      "trailing_7_day_mean": 3644.5714285714284,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-26",
+      "actual": 4988.0,
+      "previous_day": 5378.0,
+      "trailing_7_day_mean": 3848.285714285714,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-27",
+      "actual": 5352.0,
+      "previous_day": 4988.0,
+      "trailing_7_day_mean": 4009.1428571428573,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-28",
+      "actual": 4692.0,
+      "previous_day": 5352.0,
+      "trailing_7_day_mean": 4374.285714285715,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-29",
+      "actual": 2924.0,
+      "previous_day": 4692.0,
+      "trailing_7_day_mean": 4386.428571428572,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-30",
+      "actual": 4255.0,
+      "previous_day": 2924.0,
+      "trailing_7_day_mean": 4328.857142857143,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "usage_storage",
+      "date": "2023-03-31",
+      "actual": 4293.0,
+      "previous_day": 4255.0,
+      "trailing_7_day_mean": 4538.857142857143,
+      "training_mean": 3638.2361111111113
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-14",
+      "actual": 942.0,
+      "previous_day": 1423.0,
+      "trailing_7_day_mean": 1119.7142857142858,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-15",
+      "actual": 1286.0,
+      "previous_day": 942.0,
+      "trailing_7_day_mean": 1128.142857142857,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-16",
+      "actual": 1099.0,
+      "previous_day": 1286.0,
+      "trailing_7_day_mean": 1154.857142857143,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-17",
+      "actual": 801.0,
+      "previous_day": 1099.0,
+      "trailing_7_day_mean": 1126.0,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-18",
+      "actual": 1143.0,
+      "previous_day": 801.0,
+      "trailing_7_day_mean": 1088.5714285714287,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-19",
+      "actual": 847.0,
+      "previous_day": 1143.0,
+      "trailing_7_day_mean": 1114.5714285714287,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-20",
+      "actual": 932.0,
+      "previous_day": 847.0,
+      "trailing_7_day_mean": 1077.2857142857142,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-21",
+      "actual": 875.0,
+      "previous_day": 932.0,
+      "trailing_7_day_mean": 1007.1428571428571,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-22",
+      "actual": 1084.0,
+      "previous_day": 875.0,
+      "trailing_7_day_mean": 997.5714285714286,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-23",
+      "actual": 1136.0,
+      "previous_day": 1084.0,
+      "trailing_7_day_mean": 968.7142857142857,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-24",
+      "actual": 1429.0,
+      "previous_day": 1136.0,
+      "trailing_7_day_mean": 974.0,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-25",
+      "actual": 1132.0,
+      "previous_day": 1429.0,
+      "trailing_7_day_mean": 1063.7142857142858,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-26",
+      "actual": 954.0,
+      "previous_day": 1132.0,
+      "trailing_7_day_mean": 1062.142857142857,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-27",
+      "actual": 1329.0,
+      "previous_day": 954.0,
+      "trailing_7_day_mean": 1077.4285714285713,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-28",
+      "actual": 1124.0,
+      "previous_day": 1329.0,
+      "trailing_7_day_mean": 1134.142857142857,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-29",
+      "actual": 1181.0,
+      "previous_day": 1124.0,
+      "trailing_7_day_mean": 1169.7142857142858,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-30",
+      "actual": 1177.0,
+      "previous_day": 1181.0,
+      "trailing_7_day_mean": 1183.5714285714287,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "East US",
+      "metric": "users_active",
+      "date": "2023-03-31",
+      "actual": 1048.0,
+      "previous_day": 1177.0,
+      "trailing_7_day_mean": 1189.4285714285713,
+      "training_mean": 1056.5694444444443
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-14",
+      "actual": 78.33333333333333,
+      "previous_day": 79.33333333333333,
+      "trailing_7_day_mean": 73.80952380952381,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-15",
+      "actual": 68.0,
+      "previous_day": 78.33333333333333,
+      "trailing_7_day_mean": 74.61904761904762,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-16",
+      "actual": 81.66666666666667,
+      "previous_day": 68.0,
+      "trailing_7_day_mean": 73.80952380952381,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-17",
+      "actual": 78.66666666666667,
+      "previous_day": 81.66666666666667,
+      "trailing_7_day_mean": 76.0,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-18",
+      "actual": 79.0,
+      "previous_day": 78.66666666666667,
+      "trailing_7_day_mean": 76.95238095238095,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-19",
+      "actual": 85.0,
+      "previous_day": 79.0,
+      "trailing_7_day_mean": 76.76190476190476,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-20",
+      "actual": 76.33333333333333,
+      "previous_day": 85.0,
+      "trailing_7_day_mean": 78.57142857142857,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-21",
+      "actual": 79.33333333333333,
+      "previous_day": 76.33333333333333,
+      "trailing_7_day_mean": 78.14285714285714,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-22",
+      "actual": 59.666666666666664,
+      "previous_day": 79.33333333333333,
+      "trailing_7_day_mean": 78.28571428571429,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-23",
+      "actual": 70.33333333333333,
+      "previous_day": 59.666666666666664,
+      "trailing_7_day_mean": 77.0952380952381,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-24",
+      "actual": 57.666666666666664,
+      "previous_day": 70.33333333333333,
+      "trailing_7_day_mean": 75.47619047619048,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-25",
+      "actual": 77.33333333333333,
+      "previous_day": 57.666666666666664,
+      "trailing_7_day_mean": 72.47619047619047,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-26",
+      "actual": 77.0,
+      "previous_day": 77.33333333333333,
+      "trailing_7_day_mean": 72.23809523809524,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-27",
+      "actual": 93.0,
+      "previous_day": 77.0,
+      "trailing_7_day_mean": 71.09523809523809,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-28",
+      "actual": 78.33333333333333,
+      "previous_day": 93.0,
+      "trailing_7_day_mean": 73.47619047619047,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-29",
+      "actual": 78.66666666666667,
+      "previous_day": 78.33333333333333,
+      "trailing_7_day_mean": 73.33333333333333,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-30",
+      "actual": 78.0,
+      "previous_day": 78.66666666666667,
+      "trailing_7_day_mean": 76.04761904761905,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_cpu",
+      "date": "2023-03-31",
+      "actual": 77.66666666666667,
+      "previous_day": 78.0,
+      "trailing_7_day_mean": 77.14285714285714,
+      "training_mean": 74.51851851851852
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-14",
+      "actual": 3769.0,
+      "previous_day": 2324.0,
+      "trailing_7_day_mean": 3199.0,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-15",
+      "actual": 4200.0,
+      "previous_day": 3769.0,
+      "trailing_7_day_mean": 3171.714285714286,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-16",
+      "actual": 2634.0,
+      "previous_day": 4200.0,
+      "trailing_7_day_mean": 3226.285714285714,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-17",
+      "actual": 5437.0,
+      "previous_day": 2634.0,
+      "trailing_7_day_mean": 3218.8571428571427,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-18",
+      "actual": 4248.0,
+      "previous_day": 5437.0,
+      "trailing_7_day_mean": 3613.4285714285716,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-19",
+      "actual": 2541.0,
+      "previous_day": 4248.0,
+      "trailing_7_day_mean": 3825.0,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-20",
+      "actual": 3117.0,
+      "previous_day": 2541.0,
+      "trailing_7_day_mean": 3593.285714285714,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-21",
+      "actual": 2699.0,
+      "previous_day": 3117.0,
+      "trailing_7_day_mean": 3706.5714285714284,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-22",
+      "actual": 3430.0,
+      "previous_day": 2699.0,
+      "trailing_7_day_mean": 3553.714285714286,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-23",
+      "actual": 3464.0,
+      "previous_day": 3430.0,
+      "trailing_7_day_mean": 3443.714285714286,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-24",
+      "actual": 4083.0,
+      "previous_day": 3464.0,
+      "trailing_7_day_mean": 3562.285714285714,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-25",
+      "actual": 3563.0,
+      "previous_day": 4083.0,
+      "trailing_7_day_mean": 3368.8571428571427,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-26",
+      "actual": 3050.0,
+      "previous_day": 3563.0,
+      "trailing_7_day_mean": 3271.0,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-27",
+      "actual": 3058.0,
+      "previous_day": 3050.0,
+      "trailing_7_day_mean": 3343.714285714286,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-28",
+      "actual": 5197.0,
+      "previous_day": 3058.0,
+      "trailing_7_day_mean": 3335.285714285714,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-29",
+      "actual": 2984.0,
+      "previous_day": 5197.0,
+      "trailing_7_day_mean": 3692.1428571428573,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-30",
+      "actual": 4289.0,
+      "previous_day": 2984.0,
+      "trailing_7_day_mean": 3628.4285714285716,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "usage_storage",
+      "date": "2023-03-31",
+      "actual": 3988.0,
+      "previous_day": 4289.0,
+      "trailing_7_day_mean": 3746.285714285714,
+      "training_mean": 3693.4861111111113
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-14",
+      "actual": 685.0,
+      "previous_day": 911.0,
+      "trailing_7_day_mean": 1069.2857142857142,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-15",
+      "actual": 991.0,
+      "previous_day": 685.0,
+      "trailing_7_day_mean": 981.1428571428571,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-16",
+      "actual": 1159.0,
+      "previous_day": 991.0,
+      "trailing_7_day_mean": 973.8571428571429,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-17",
+      "actual": 952.0,
+      "previous_day": 1159.0,
+      "trailing_7_day_mean": 1026.4285714285713,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-18",
+      "actual": 875.0,
+      "previous_day": 952.0,
+      "trailing_7_day_mean": 1002.5714285714286,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-19",
+      "actual": 878.0,
+      "previous_day": 875.0,
+      "trailing_7_day_mean": 939.2857142857143,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-20",
+      "actual": 717.0,
+      "previous_day": 878.0,
+      "trailing_7_day_mean": 921.5714285714286,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-21",
+      "actual": 1246.0,
+      "previous_day": 717.0,
+      "trailing_7_day_mean": 893.8571428571429,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-22",
+      "actual": 859.0,
+      "previous_day": 1246.0,
+      "trailing_7_day_mean": 974.0,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-23",
+      "actual": 1202.0,
+      "previous_day": 859.0,
+      "trailing_7_day_mean": 955.1428571428571,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-24",
+      "actual": 1040.0,
+      "previous_day": 1202.0,
+      "trailing_7_day_mean": 961.2857142857143,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-25",
+      "actual": 1363.0,
+      "previous_day": 1040.0,
+      "trailing_7_day_mean": 973.8571428571429,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-26",
+      "actual": 1338.0,
+      "previous_day": 1363.0,
+      "trailing_7_day_mean": 1043.5714285714287,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-27",
+      "actual": 714.0,
+      "previous_day": 1338.0,
+      "trailing_7_day_mean": 1109.2857142857142,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-28",
+      "actual": 1069.0,
+      "previous_day": 714.0,
+      "trailing_7_day_mean": 1108.857142857143,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-29",
+      "actual": 957.0,
+      "previous_day": 1069.0,
+      "trailing_7_day_mean": 1083.5714285714287,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-30",
+      "actual": 1051.0,
+      "previous_day": 957.0,
+      "trailing_7_day_mean": 1097.5714285714287,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "North Europe",
+      "metric": "users_active",
+      "date": "2023-03-31",
+      "actual": 1301.0,
+      "previous_day": 1051.0,
+      "trailing_7_day_mean": 1076.0,
+      "training_mean": 1044.2222222222222
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-14",
+      "actual": 60.333333333333336,
+      "previous_day": 78.0,
+      "trailing_7_day_mean": 76.9047619047619,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-15",
+      "actual": 70.66666666666667,
+      "previous_day": 60.333333333333336,
+      "trailing_7_day_mean": 73.23809523809524,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-16",
+      "actual": 61.333333333333336,
+      "previous_day": 70.66666666666667,
+      "trailing_7_day_mean": 71.61904761904762,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-17",
+      "actual": 76.66666666666667,
+      "previous_day": 61.333333333333336,
+      "trailing_7_day_mean": 68.28571428571429,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-18",
+      "actual": 70.66666666666667,
+      "previous_day": 76.66666666666667,
+      "trailing_7_day_mean": 69.33333333333333,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-19",
+      "actual": 67.66666666666667,
+      "previous_day": 70.66666666666667,
+      "trailing_7_day_mean": 69.57142857142857,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-20",
+      "actual": 76.33333333333333,
+      "previous_day": 67.66666666666667,
+      "trailing_7_day_mean": 69.33333333333334,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-21",
+      "actual": 62.666666666666664,
+      "previous_day": 76.33333333333333,
+      "trailing_7_day_mean": 69.0952380952381,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-22",
+      "actual": 77.66666666666667,
+      "previous_day": 62.666666666666664,
+      "trailing_7_day_mean": 69.42857142857143,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-23",
+      "actual": 73.66666666666667,
+      "previous_day": 77.66666666666667,
+      "trailing_7_day_mean": 70.42857142857143,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-24",
+      "actual": 79.0,
+      "previous_day": 73.66666666666667,
+      "trailing_7_day_mean": 72.19047619047619,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-25",
+      "actual": 60.333333333333336,
+      "previous_day": 79.0,
+      "trailing_7_day_mean": 72.52380952380952,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-26",
+      "actual": 74.66666666666667,
+      "previous_day": 60.333333333333336,
+      "trailing_7_day_mean": 71.04761904761905,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-27",
+      "actual": 67.0,
+      "previous_day": 74.66666666666667,
+      "trailing_7_day_mean": 72.04761904761905,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-28",
+      "actual": 71.0,
+      "previous_day": 67.0,
+      "trailing_7_day_mean": 70.71428571428572,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-29",
+      "actual": 81.66666666666667,
+      "previous_day": 71.0,
+      "trailing_7_day_mean": 71.90476190476191,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-30",
+      "actual": 86.0,
+      "previous_day": 81.66666666666667,
+      "trailing_7_day_mean": 72.47619047619048,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_cpu",
+      "date": "2023-03-31",
+      "actual": 72.66666666666667,
+      "previous_day": 86.0,
+      "trailing_7_day_mean": 74.23809523809524,
+      "training_mean": 74.43055555555556
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-14",
+      "actual": 5042.0,
+      "previous_day": 3971.0,
+      "trailing_7_day_mean": 3660.5714285714284,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-15",
+      "actual": 3571.0,
+      "previous_day": 5042.0,
+      "trailing_7_day_mean": 3670.8571428571427,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-16",
+      "actual": 2521.0,
+      "previous_day": 3571.0,
+      "trailing_7_day_mean": 3699.285714285714,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-17",
+      "actual": 4679.0,
+      "previous_day": 2521.0,
+      "trailing_7_day_mean": 3550.1428571428573,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-18",
+      "actual": 3507.0,
+      "previous_day": 4679.0,
+      "trailing_7_day_mean": 3808.0,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-19",
+      "actual": 3066.0,
+      "previous_day": 3507.0,
+      "trailing_7_day_mean": 3759.4285714285716,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-20",
+      "actual": 2836.0,
+      "previous_day": 3066.0,
+      "trailing_7_day_mean": 3765.285714285714,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-21",
+      "actual": 2856.0,
+      "previous_day": 2836.0,
+      "trailing_7_day_mean": 3603.1428571428573,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-22",
+      "actual": 3698.0,
+      "previous_day": 2856.0,
+      "trailing_7_day_mean": 3290.8571428571427,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-23",
+      "actual": 3575.0,
+      "previous_day": 3698.0,
+      "trailing_7_day_mean": 3309.0,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-24",
+      "actual": 4139.0,
+      "previous_day": 3575.0,
+      "trailing_7_day_mean": 3459.5714285714284,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-25",
+      "actual": 3314.0,
+      "previous_day": 4139.0,
+      "trailing_7_day_mean": 3382.4285714285716,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-26",
+      "actual": 3465.0,
+      "previous_day": 3314.0,
+      "trailing_7_day_mean": 3354.8571428571427,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-27",
+      "actual": 3887.0,
+      "previous_day": 3465.0,
+      "trailing_7_day_mean": 3411.8571428571427,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-28",
+      "actual": 2754.0,
+      "previous_day": 3887.0,
+      "trailing_7_day_mean": 3562.0,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-29",
+      "actual": 2474.0,
+      "previous_day": 2754.0,
+      "trailing_7_day_mean": 3547.4285714285716,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-30",
+      "actual": 2282.0,
+      "previous_day": 2474.0,
+      "trailing_7_day_mean": 3372.5714285714284,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "usage_storage",
+      "date": "2023-03-31",
+      "actual": 3497.0,
+      "previous_day": 2282.0,
+      "trailing_7_day_mean": 3187.8571428571427,
+      "training_mean": 3726.125
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-14",
+      "actual": 985.0,
+      "previous_day": 1138.0,
+      "trailing_7_day_mean": 1181.7142857142858,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-15",
+      "actual": 1015.0,
+      "previous_day": 985.0,
+      "trailing_7_day_mean": 1154.0,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-16",
+      "actual": 1007.0,
+      "previous_day": 1015.0,
+      "trailing_7_day_mean": 1138.142857142857,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-17",
+      "actual": 1003.0,
+      "previous_day": 1007.0,
+      "trailing_7_day_mean": 1120.4285714285713,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-18",
+      "actual": 1054.0,
+      "previous_day": 1003.0,
+      "trailing_7_day_mean": 1107.0,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-19",
+      "actual": 798.0,
+      "previous_day": 1054.0,
+      "trailing_7_day_mean": 1075.142857142857,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-20",
+      "actual": 1257.0,
+      "previous_day": 798.0,
+      "trailing_7_day_mean": 1000.0,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-21",
+      "actual": 1016.0,
+      "previous_day": 1257.0,
+      "trailing_7_day_mean": 1017.0,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-22",
+      "actual": 1096.0,
+      "previous_day": 1016.0,
+      "trailing_7_day_mean": 1021.4285714285714,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-23",
+      "actual": 930.0,
+      "previous_day": 1096.0,
+      "trailing_7_day_mean": 1033.0,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-24",
+      "actual": 960.0,
+      "previous_day": 930.0,
+      "trailing_7_day_mean": 1022.0,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-25",
+      "actual": 1155.0,
+      "previous_day": 960.0,
+      "trailing_7_day_mean": 1015.8571428571429,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-26",
+      "actual": 1084.0,
+      "previous_day": 1155.0,
+      "trailing_7_day_mean": 1030.2857142857142,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-27",
+      "actual": 1014.0,
+      "previous_day": 1084.0,
+      "trailing_7_day_mean": 1071.142857142857,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-28",
+      "actual": 1066.0,
+      "previous_day": 1014.0,
+      "trailing_7_day_mean": 1036.4285714285713,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-29",
+      "actual": 946.0,
+      "previous_day": 1066.0,
+      "trailing_7_day_mean": 1043.5714285714287,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-30",
+      "actual": 1182.0,
+      "previous_day": 946.0,
+      "trailing_7_day_mean": 1022.1428571428571,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "Southeast Asia",
+      "metric": "users_active",
+      "date": "2023-03-31",
+      "actual": 1097.0,
+      "previous_day": 1182.0,
+      "trailing_7_day_mean": 1058.142857142857,
+      "training_mean": 1076.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-14",
+      "actual": 74.66666666666667,
+      "previous_day": 94.66666666666667,
+      "trailing_7_day_mean": 78.57142857142857,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-15",
+      "actual": 71.0,
+      "previous_day": 74.66666666666667,
+      "trailing_7_day_mean": 79.80952380952381,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-16",
+      "actual": 96.0,
+      "previous_day": 71.0,
+      "trailing_7_day_mean": 81.19047619047619,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-17",
+      "actual": 75.66666666666667,
+      "previous_day": 96.0,
+      "trailing_7_day_mean": 84.0952380952381,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-18",
+      "actual": 78.66666666666667,
+      "previous_day": 75.66666666666667,
+      "trailing_7_day_mean": 84.14285714285714,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-19",
+      "actual": 88.33333333333333,
+      "previous_day": 78.66666666666667,
+      "trailing_7_day_mean": 82.80952380952381,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-20",
+      "actual": 73.33333333333333,
+      "previous_day": 88.33333333333333,
+      "trailing_7_day_mean": 82.71428571428572,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-21",
+      "actual": 70.33333333333333,
+      "previous_day": 73.33333333333333,
+      "trailing_7_day_mean": 79.66666666666667,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-22",
+      "actual": 85.66666666666667,
+      "previous_day": 70.33333333333333,
+      "trailing_7_day_mean": 79.04761904761905,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-23",
+      "actual": 72.66666666666667,
+      "previous_day": 85.66666666666667,
+      "trailing_7_day_mean": 81.14285714285714,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-24",
+      "actual": 76.33333333333333,
+      "previous_day": 72.66666666666667,
+      "trailing_7_day_mean": 77.80952380952381,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-25",
+      "actual": 75.66666666666667,
+      "previous_day": 76.33333333333333,
+      "trailing_7_day_mean": 77.9047619047619,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-26",
+      "actual": 73.66666666666667,
+      "previous_day": 75.66666666666667,
+      "trailing_7_day_mean": 77.47619047619048,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-27",
+      "actual": 68.33333333333333,
+      "previous_day": 73.66666666666667,
+      "trailing_7_day_mean": 75.38095238095238,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-28",
+      "actual": 61.0,
+      "previous_day": 68.33333333333333,
+      "trailing_7_day_mean": 74.66666666666667,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-29",
+      "actual": 76.33333333333333,
+      "previous_day": 61.0,
+      "trailing_7_day_mean": 73.33333333333333,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-30",
+      "actual": 74.66666666666667,
+      "previous_day": 76.33333333333333,
+      "trailing_7_day_mean": 72.0,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_cpu",
+      "date": "2023-03-31",
+      "actual": 61.0,
+      "previous_day": 74.66666666666667,
+      "trailing_7_day_mean": 72.28571428571429,
+      "training_mean": 73.96296296296296
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-14",
+      "actual": 3032.0,
+      "previous_day": 3866.0,
+      "trailing_7_day_mean": 3895.285714285714,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-15",
+      "actual": 3393.0,
+      "previous_day": 3032.0,
+      "trailing_7_day_mean": 3701.285714285714,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-16",
+      "actual": 3392.0,
+      "previous_day": 3393.0,
+      "trailing_7_day_mean": 3688.5714285714284,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-17",
+      "actual": 2824.0,
+      "previous_day": 3392.0,
+      "trailing_7_day_mean": 3565.285714285714,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-18",
+      "actual": 3175.0,
+      "previous_day": 2824.0,
+      "trailing_7_day_mean": 3518.285714285714,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-19",
+      "actual": 4127.0,
+      "previous_day": 3175.0,
+      "trailing_7_day_mean": 3401.4285714285716,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-20",
+      "actual": 4536.0,
+      "previous_day": 4127.0,
+      "trailing_7_day_mean": 3401.285714285714,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-21",
+      "actual": 3567.0,
+      "previous_day": 4536.0,
+      "trailing_7_day_mean": 3497.0,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-22",
+      "actual": 4004.0,
+      "previous_day": 3567.0,
+      "trailing_7_day_mean": 3573.4285714285716,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-23",
+      "actual": 4413.0,
+      "previous_day": 4004.0,
+      "trailing_7_day_mean": 3660.714285714286,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-24",
+      "actual": 3782.0,
+      "previous_day": 4413.0,
+      "trailing_7_day_mean": 3806.5714285714284,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-25",
+      "actual": 3229.0,
+      "previous_day": 3782.0,
+      "trailing_7_day_mean": 3943.4285714285716,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-26",
+      "actual": 3509.0,
+      "previous_day": 3229.0,
+      "trailing_7_day_mean": 3951.1428571428573,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-27",
+      "actual": 4416.0,
+      "previous_day": 3509.0,
+      "trailing_7_day_mean": 3862.8571428571427,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-28",
+      "actual": 3911.0,
+      "previous_day": 4416.0,
+      "trailing_7_day_mean": 3845.714285714286,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-29",
+      "actual": 4237.0,
+      "previous_day": 3911.0,
+      "trailing_7_day_mean": 3894.8571428571427,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-30",
+      "actual": 2622.0,
+      "previous_day": 4237.0,
+      "trailing_7_day_mean": 3928.1428571428573,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "usage_storage",
+      "date": "2023-03-31",
+      "actual": 3322.0,
+      "previous_day": 2622.0,
+      "trailing_7_day_mean": 3672.285714285714,
+      "training_mean": 3882.3194444444443
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-14",
+      "actual": 762.0,
+      "previous_day": 1152.0,
+      "trailing_7_day_mean": 1034.7142857142858,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-15",
+      "actual": 1277.0,
+      "previous_day": 762.0,
+      "trailing_7_day_mean": 989.0,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-16",
+      "actual": 1164.0,
+      "previous_day": 1277.0,
+      "trailing_7_day_mean": 1030.0,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-17",
+      "actual": 810.0,
+      "previous_day": 1164.0,
+      "trailing_7_day_mean": 1056.4285714285713,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-18",
+      "actual": 1077.0,
+      "previous_day": 810.0,
+      "trailing_7_day_mean": 1030.2857142857142,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-19",
+      "actual": 1040.0,
+      "previous_day": 1077.0,
+      "trailing_7_day_mean": 1049.7142857142858,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-20",
+      "actual": 924.0,
+      "previous_day": 1040.0,
+      "trailing_7_day_mean": 1040.2857142857142,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-21",
+      "actual": 1281.0,
+      "previous_day": 924.0,
+      "trailing_7_day_mean": 1007.7142857142857,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-22",
+      "actual": 1279.0,
+      "previous_day": 1281.0,
+      "trailing_7_day_mean": 1081.857142857143,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-23",
+      "actual": 1075.0,
+      "previous_day": 1279.0,
+      "trailing_7_day_mean": 1082.142857142857,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-24",
+      "actual": 1047.0,
+      "previous_day": 1075.0,
+      "trailing_7_day_mean": 1069.4285714285713,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-25",
+      "actual": 778.0,
+      "previous_day": 1047.0,
+      "trailing_7_day_mean": 1103.2857142857142,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-26",
+      "actual": 1271.0,
+      "previous_day": 778.0,
+      "trailing_7_day_mean": 1060.5714285714287,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-27",
+      "actual": 856.0,
+      "previous_day": 1271.0,
+      "trailing_7_day_mean": 1093.5714285714287,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-28",
+      "actual": 1410.0,
+      "previous_day": 856.0,
+      "trailing_7_day_mean": 1083.857142857143,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-29",
+      "actual": 710.0,
+      "previous_day": 1410.0,
+      "trailing_7_day_mean": 1102.2857142857142,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-30",
+      "actual": 1123.0,
+      "previous_day": 710.0,
+      "trailing_7_day_mean": 1021.0,
+      "training_mean": 1063.875
+    },
+    {
+      "region": "West US",
+      "metric": "users_active",
+      "date": "2023-03-31",
+      "actual": 1094.0,
+      "previous_day": 1123.0,
+      "trailing_7_day_mean": 1027.857142857143,
+      "training_mean": 1063.875
+    }
+  ]
+}

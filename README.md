@@ -1,4 +1,6 @@
 # 🚀 Azure Demand Forecasting - Integrated Forecasting Platform
+
+> **Evaluation note:** The earlier 84.7% forecast-accuracy headline is not backed by a verified calculation of that exact number. See [chronological baseline and historical metric limitations](evaluation/README.md) for reproducible results and known leakage risks.
 ### AI-Powered Analytics Platform for Enterprise Resource Management
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://python.org/)
