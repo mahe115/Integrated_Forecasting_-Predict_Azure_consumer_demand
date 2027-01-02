@@ -9,6 +9,7 @@ processed_dir = 'data/processed'
 os.makedirs(output_dir, exist_ok=True)
 os.makedirs(processed_dir, exist_ok=True)
 
+
 # Load raw datasets
 azure_df = pd.read_csv('data/raw/azure_usage.csv')
 external_df = pd.read_csv('data/raw/external_factors.csv')
