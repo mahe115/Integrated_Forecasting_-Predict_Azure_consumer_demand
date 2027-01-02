@@ -30,8 +30,7 @@ from tensorflow.keras.callbacks import EarlyStopping
 #     handlers=[
 #         logging.FileHandler('pipeline.log'),
 #         logging.StreamHandler()
-#     ]
-# )
+#     ])
 # Set your desired log directory
 log_dir = "D:/infosysspringboard projects/project1-1stmilestine/AZURE_BACKEND_TEAM-B/backend automated reports/pipelogs files"
 os.makedirs(log_dir, exist_ok=True)
