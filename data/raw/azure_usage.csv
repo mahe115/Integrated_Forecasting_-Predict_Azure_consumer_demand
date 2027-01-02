@@ -5,7 +5,7 @@ date,region,resource_type,usage_cpu,usage_storage,users_active
 2023-01-01,West US,VM,60,1982,287
 2023-01-01,West US,Storage,85,1371,351
 2023-01-01,West US,Container,52,1832,457
-2023-01-01,North Europe,VM,73,1937,493
+2023-01-01,North Europe,VM,73,1937,494
 2023-01-01,North Europe,Storage,51,1715,476
 2023-01-01,North Europe,Container,82,959,221
 2023-01-01,Southeast Asia,VM,93,1356,248
