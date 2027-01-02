@@ -4,7 +4,7 @@ import sys
 import os
 
 def start_pipeline_service():
-    """Start the training pipeline as a background service"""
+    """Start the training Pipeline as a background service"""
     
     # Start the main API server
     print("Starting FastAPI server...")
