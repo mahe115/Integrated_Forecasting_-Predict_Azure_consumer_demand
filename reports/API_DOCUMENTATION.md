@@ -15,7 +15,7 @@ The Azure Demand Forecasting Platform provides a comprehensive REST API with 47 
 **Base URL**: `http://localhost:5000/api`  
 **Authentication**: Currently open (token-based auth available for production)  
 **Response Format**: JSON  
-**Rate Limit**: 1000 requests/minute per IP  
+**Rate Limit**: 1000 requests/minute per- IP  
 
 ---
 
